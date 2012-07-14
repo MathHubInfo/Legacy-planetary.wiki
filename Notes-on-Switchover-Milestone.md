@@ -25,7 +25,8 @@ This page divides the tickets in the Switchover milestone into "must have" and "
 - [#78](https://github.com/cdavid/drupal_planetary/issues/78) "view source" feature
 - [#75](https://github.com/cdavid/drupal_planetary/issues/75) be sure to fully handle "deletion" feature
 - [#106](https://github.com/cdavid/drupal_planetary/issues/106) be sure to fully handle "see more" feature
-- [#48](https://github.com/cdavid/drupal_planetary/issues/48) delete article metadata from virtuoso on article deletion - [#90](https://github.com/cdavid/drupal_planetary/issues/90) version numbers for articles are wrong 
+- [#48](https://github.com/cdavid/drupal_planetary/issues/48) delete article metadata from virtuoso on article deletion
+- [#90](https://github.com/cdavid/drupal_planetary/issues/90) version numbers for articles are wrong 
 
 ## Some other workflow enhancements
 - [#49](https://github.com/cdavid/drupal_planetary/issues/49) tagging/sectioning system feature
