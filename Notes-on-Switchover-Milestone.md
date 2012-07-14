@@ -10,6 +10,7 @@ This page divides the tickets in the Switchover milestone into "must have" and "
 ## Services
 - [#126](https://github.com/cdavid/drupal_planetary/issues/126) How to run LaTeXML under Apache? (was: How to set up LaTeXML daemon watchdog?)
 - [#77](https://github.com/cdavid/drupal_planetary/issues/77) make sure virtuoso stays alive 
+- [#57](https://github.com/cdavid/drupal_planetary/issues/57) non-interactive autolinker (NNexus?)
 
 ## Content
 - [#159](https://github.com/cdavid/drupal_planetary/issues/159) saving versions in Git-compatible format
