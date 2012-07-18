@@ -4,7 +4,7 @@ This page divides the tickets in the Switchover milestone into "must have" and "
 
 ## OG improvements
 
-- [#142](https://github.com/cdavid/drupal_planetary/issues/142) adding user (to a group) by admin doesn't change their role 
+- ~~[#142](https://github.com/cdavid/drupal_planetary/issues/142) adding user (to a group) by admin doesn't change their role~~
 - [#54](https://github.com/cdavid/drupal_planetary/issues/54) different behavior for different kinds of groups (subtypes)
 
 ## Services
