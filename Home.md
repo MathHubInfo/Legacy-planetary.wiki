@@ -8,3 +8,7 @@ If you're looking for a good place to get started with the code, you could try t
 
 * ["code cleanup" items](https://github.com/cdavid/drupal_planetary/issues?milestone=3&page=1&state=open) 
 * [issues tagged as "minor"](https://github.com/cdavid/drupal_planetary/issues?labels=minor&milestone=&page=1&state=open)
+
+Some more substantial issues are indexed here:
+
+* [Outstanding issues for the Switchover Milestone](https://github.com/cdavid/drupal_planetary/wiki/Notes-on-Switchover-Milestone)
