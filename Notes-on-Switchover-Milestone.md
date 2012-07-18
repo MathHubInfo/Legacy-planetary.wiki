@@ -19,6 +19,9 @@ This page divides the tickets in the Switchover milestone into "must have" and "
 - [#74](https://github.com/cdavid/drupal_planetary/issues/74) how to handle articles that contain their own preamble (collabs(?))
 - [#51](https://github.com/cdavid/drupal_planetary/issues/51) requests: import and workflow migration 
 
+## Bugfix
+- [#168](https://github.com/cdavid/drupal_planetary/issues/168) can't consistently save corrections
+
 # Nice to have
 
 ## Some obvious UI features
