@@ -16,7 +16,7 @@ This page divides the tickets in the Switchover milestone into "must have" and "
 - [#122](https://github.com/cdavid/drupal_planetary/issues/122) collaborations (public and private) 
 - [#121](https://github.com/cdavid/drupal_planetary/issues/121) import old scores instead of re-computing migration
 - ~~[#74](https://github.com/cdavid/drupal_planetary/issues/74) how to handle articles that contain their own preamble (collabs(?))~~
-- [#51](https://github.com/cdavid/drupal_planetary/issues/51) requests: import and workflow migration 
+- [#51](https://github.com/cdavid/drupal_planetary/issues/51) requests workflow 
 - ~~[#180](https://github.com/cdavid/drupal_planetary/issues/180) Major section dropdown for articles (with collaborations as the first example to populate, other data to work into the migration script)~~
 
 ## Bugfix
