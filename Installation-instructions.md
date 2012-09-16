@@ -22,7 +22,8 @@ ln -s /home/planetary/drush/drush /usr/local/bin/drush
 mysql -u root -p
 
 CREATE DATABASE planetary;
-GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER ON planetary.* TO 'planetary'@'localhost' IDENTIFIED BY 'make-something-up';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER ON planetary.*
+TO 'planetary'@'localhost' IDENTIFIED BY 'make-something-up';
 ```
 
 ## CONFIGURE APACHE ✓
@@ -165,10 +166,9 @@ cd ShareJS
 git checkout ace_services
 ```
 
-``
+```
 sudo apt-get install redis-server coffeescript
 ```
-
 Or grab the latest coffeescript if you're on an older system: http://coffeescript.org/
 
 ```
