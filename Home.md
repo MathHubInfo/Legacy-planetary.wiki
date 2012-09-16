@@ -2,6 +2,10 @@ Most of our user docs are on our [Trac](http://trac.mathweb.org/planetary), nota
 
 * [Installation instructions](http://trac.mathweb.org/planetary/wiki/DrupalPorting)
 
+However you can also find a condensed version of the installation instructions on this wiki!
+
+* [Installation instructions (all on one page)](https://github.com/cdavid/drupal_planetary/wiki/Installation-instructions)
+
 If you want to get in touch with the Planetary dev team, we have a [Google Group](http://groups.google.com/group/planetary-dev) set up for that.
 
 If you're looking for a good place to get started with the code, you could try these items, which should be relatively easy for beginners!
