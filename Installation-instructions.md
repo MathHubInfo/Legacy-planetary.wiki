@@ -196,4 +196,4 @@ installation instructions are similar to those for LaTeXML, will follow those la
 
 ## INSTALL APACHE SOLR ✘
 
-## WORK ON LATEX INTEGRATION TO GENERATE PDFS ✘
+## WORK ON LATEX INTEGRATION TO GENERATE PDFs ✘
