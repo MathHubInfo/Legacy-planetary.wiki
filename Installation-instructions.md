@@ -43,7 +43,7 @@ TO 'planetary'@'localhost' IDENTIFIED BY 'make-something-up';
 </VirtualHost>
 ```
 
-## INSTALL REQUIRED MODULES ✓ (but look through main installation instructions again)
+## INSTALL REQUIRED MODULES ✓ 
 
 ```
 drush -y dl migrate views features reroute_email references \
@@ -56,6 +56,8 @@ drush -y dl og-7.x-2.x-dev entityreference-7.x-1.x-dev entity-7.x-1.x-dev \
  views_bulk_operations-7.x-3.x-dev captcha-7.x-1.x-dev efq_views-7.x-1.x-dev \
  watcher-7.x-1.x-dev rdfx-7.x-2.x-dev
 ```
+
+Look through the [main installation instructions](http://trac.mathweb.org/planetary/wiki/DrupalPorting) to make sure you have all the necessary configuration steps sorted out.
 
 ## INSTALL LATEXML ✓
 
@@ -85,7 +87,7 @@ sudo chgrp -R www-data /path/to/LaTeXML/webapp
 sudo chmod -R g+w /path/to/LaTeXML/webapp
 ```
 
-Create a "latexml" file in /etc/apache2/sites-available and /etc/apache2/sites-enabled
+Create a "latexml" file in ``/etc/apache2/sites-available``` like this:
 
 ```
 <VirtualHost *:80>
@@ -108,6 +110,8 @@ Create a "latexml" file in /etc/apache2/sites-available and /etc/apache2/sites-e
     CustomLog /var/log/apache2/latexml.access.log combined
 </VirtualHost>
 ```
+
+and turn it on.
 
 ## SET UP VIRTUOSO ✓
 
