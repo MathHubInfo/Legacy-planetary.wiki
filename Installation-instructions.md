@@ -1,4 +1,4 @@
-## INSTALL PLANETARY <a id="top">&nbsp;</a>✓
+## INSTALL PLANETARY ✓
 
 ```
 git clone git://github.com/cdavid/drupal_planetary.git
@@ -190,7 +190,7 @@ cake.coffeescript webclient
 bin/exampleserver
 ```
 
-## INSTALL APACHE SOLR <a id="solr">&nbsp;</a>✓
+## INSTALL APACHE SOLR ✓
 
 ```
 wget http://mirror.ox.ac.uk/sites/rsync.apache.org/lucene/solr/3.6.1/apache-solr-3.6.1-src.tgz
