@@ -196,4 +196,40 @@ installation instructions are similar to those for LaTeXML, will follow those la
 
 ## INSTALL APACHE SOLR ✘
 
+```
+wget http://mirror.ox.ac.uk/sites/rsync.apache.org/lucene/solr/3.6.1/apache-solr-3.6.1-src.tgz
+tar -zxvf apache-solr-3.6.1-src.tgz
+cd apache-solr-3.6.1
+sudo apt-get install ant
+
+ant ivy-bootstrap
+
+sudo add-apt-repository ppa:ferramroberto/java
+sudo apt-get update
+sudo apt-get install sun-java6-jdk
+
+ant compile
+
+mv solr/example/solr/conf/schema.xml solr/example/solr/conf/schema.bak
+mv solr/example/solr/conf/solrconfig.xml solr/example/solr/conf/solrconfig.bak
+mv solr/example/solr/conf/protwords.txt solr/example/solr/conf/protwords.bak
+
+cd ../drupal_planetary
+drush dl apachesolr
+
+cp sites/all/modules/apachesolr/solr-conf/schema-solr3x.xml solr/example/solr/conf/schema.xml
+cp sites/all/modules/apachesolr/solr-conf/schema-solr3x.xml ../apache-solr-3.6.1/solr/example/solr/conf/schema.xml
+cp sites/all/modules/apachesolr/solr-conf/solrconfig.xml ../apache-solr-3.6.1/solr/example/solr/conf/solrconfig.xml
+cp sites/all/modules/apachesolr/solr-conf/protwords.txt ../apache-solr-3.6.1/solr/example/solr/conf/protwords.txt
+
+cd ../apache-solr-3.6.1/solr/
+ant example
+
+lynx http://localhost:8983/solr/admin/
+
+drush -y en apachesolr apachesolr_search
+```
+
+Now you can visit ```admin/config/search/apachesolr```.  Some further information (YMMV) at http://drupalcode.org/project/apachesolr.git/blob_plain/refs/heads/7.x-1.x:/README.txt
+
 ## WORK ON LATEX INTEGRATION TO GENERATE PDFs ✘
