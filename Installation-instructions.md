@@ -206,11 +206,15 @@ cd apache-solr-3.6.1
 sudo apt-get install ant
 
 ant ivy-bootstrap
-
+```
+If you don't have the JDK installed you can do something like this (or just ```sudo apt-get install openjdk-6-jdk```):
+```
 sudo add-apt-repository ppa:ferramroberto/java
 sudo apt-get update
 sudo apt-get install sun-java6-jdk
+```
 
+```
 ant compile
 
 mv solr/example/solr/conf/schema.xml solr/example/solr/conf/schema.bak
@@ -226,12 +230,16 @@ cp sites/all/modules/apachesolr/solr-conf/solrconfig.xml \
  ../apache-solr-3.6.1/solr/example/solr/conf/solrconfig.xml
 cp sites/all/modules/apachesolr/solr-conf/protwords.txt \
  ../apache-solr-3.6.1/solr/example/solr/conf/protwords.txt
+```
 
+The following step is important to get the relevant webapp to build.
+```
 cd ../apache-solr-3.6.1/solr/
 ant example
-
 lynx http://localhost:8983/solr/admin/
-
+```
+Finally:
+```
 drush -y en apachesolr apachesolr_search
 ```
 
