@@ -190,11 +190,7 @@ cake.coffeescript webclient
 bin/exampleserver
 ```
 
-## INSTALL NNEXUS ✘
-
-installation instructions are similar to those for LaTeXML, will follow those later.
-
-## INSTALL APACHE SOLR ✘
+## INSTALL APACHE SOLR ✓
 
 ```
 wget http://mirror.ox.ac.uk/sites/rsync.apache.org/lucene/solr/3.6.1/apache-solr-3.6.1-src.tgz
@@ -243,8 +239,23 @@ Finally:
 drush -y en apachesolr apachesolr_search
 ```
 
-Now you can visit ```admin/config/search/apachesolr``` to check out the configuration and control re-indexing.  You can check out the details of your index at ```admin/reports/apachesolr/solr```. In order to set Apache Solr as the default search engine (resp. hide the other search engines) you need to change the relevant radio button (resp. tick box) at ```admin/config/search/settings```.  
+Now you can visit ```admin/config/search/apachesolr``` to check out the configuration and control re-indexing.  You can check out the details of your index at ```admin/reports/apachesolr/solr```. In order to set Apache Solr as the default search engine (resp. hide the other search engines) you need to change the relevant radio button (resp. tick box) at ```admin/config/search/settings```.
 
-Some further information (YMMV) at http://drupalcode.org/project/apachesolr.git/blob_plain/refs/heads/7.x-1.x:/README.txt
+Some further information (YMMV) at http://drupalcode.org/project/apachesolr.git/blob_plain/refs/heads/7.x-1.x:/README.txt  
+
+If you want to search user pages, you should install 
+
+```
+drush -y dl apachesolr_user
+drush -y en apachesolr_user
+```
+
+and visit ```admin/config/search/apachesolr``` to tick the box selecting User as an indexable type.
+
+There are some additional plugins but details on those will follow later.  See this ticket [#141](https://github.com/cdavid/drupal_planetary/issues/141) for some further notes.
 
 ## WORK ON LATEX INTEGRATION TO GENERATE PDFs ✘
+
+## INSTALL NNEXUS ✘
+
+installation instructions are similar to those for LaTeXML, will follow those later.
