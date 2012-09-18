@@ -243,6 +243,6 @@ Finally:
 drush -y en apachesolr apachesolr_search
 ```
 
-Now you can visit ```admin/config/search/apachesolr```.  Some further information (YMMV) at http://drupalcode.org/project/apachesolr.git/blob_plain/refs/heads/7.x-1.x:/README.txt
+Now you can visit ```admin/config/search/apachesolr```.  You can check out the details of your index at ```admin/reports/apachesolr/solr```. Some further information (YMMV) at http://drupalcode.org/project/apachesolr.git/blob_plain/refs/heads/7.x-1.x:/README.txt
 
 ## WORK ON LATEX INTEGRATION TO GENERATE PDFs ✘
