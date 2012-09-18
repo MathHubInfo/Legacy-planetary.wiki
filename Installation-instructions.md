@@ -198,6 +198,9 @@ installation instructions are similar to those for LaTeXML, will follow those la
 
 ```
 wget http://mirror.ox.ac.uk/sites/rsync.apache.org/lucene/solr/3.6.1/apache-solr-3.6.1-src.tgz
+```
+
+```
 tar -zxvf apache-solr-3.6.1-src.tgz
 cd apache-solr-3.6.1
 sudo apt-get install ant
@@ -217,10 +220,12 @@ mv solr/example/solr/conf/protwords.txt solr/example/solr/conf/protwords.bak
 cd ../drupal_planetary
 drush dl apachesolr
 
-cp sites/all/modules/apachesolr/solr-conf/schema-solr3x.xml solr/example/solr/conf/schema.xml
-cp sites/all/modules/apachesolr/solr-conf/schema-solr3x.xml ../apache-solr-3.6.1/solr/example/solr/conf/schema.xml
-cp sites/all/modules/apachesolr/solr-conf/solrconfig.xml ../apache-solr-3.6.1/solr/example/solr/conf/solrconfig.xml
-cp sites/all/modules/apachesolr/solr-conf/protwords.txt ../apache-solr-3.6.1/solr/example/solr/conf/protwords.txt
+cp sites/all/modules/apachesolr/solr-conf/schema-solr3x.xml \
+ ../apache-solr-3.6.1/solr/example/solr/conf/schema.xml
+cp sites/all/modules/apachesolr/solr-conf/solrconfig.xml \
+ ../apache-solr-3.6.1/solr/example/solr/conf/solrconfig.xml
+cp sites/all/modules/apachesolr/solr-conf/protwords.txt \
+ ../apache-solr-3.6.1/solr/example/solr/conf/protwords.txt
 
 cd ../apache-solr-3.6.1/solr/
 ant example
