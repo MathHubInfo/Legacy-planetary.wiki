@@ -1,4 +1,3 @@
-
 ## INSTALL PLANETARY <a id="top">&nbsp;</a>✓
 
 ```
@@ -191,7 +190,7 @@ cake.coffeescript webclient
 bin/exampleserver
 ```
 
-## INSTALL APACHE SOLR ✓
+## INSTALL APACHE SOLR <a id="solr">&nbsp;</a>✓
 
 ```
 wget http://mirror.ox.ac.uk/sites/rsync.apache.org/lucene/solr/3.6.1/apache-solr-3.6.1-src.tgz
