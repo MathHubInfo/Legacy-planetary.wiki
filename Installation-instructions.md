@@ -241,6 +241,13 @@ drush -y en apachesolr apachesolr_search
 
 Now you can visit ```admin/config/search/apachesolr``` to check out the configuration and control re-indexing.  You can check out the details of your index at ```admin/reports/apachesolr/solr```. In order to set Apache Solr as the default search engine (resp. hide the other search engines) you need to change the relevant radio button (resp. tick box) at ```admin/config/search/settings```.
 
+To set up faceted search, install facetapi:
+```
+drush -y dl facetapi-7.x-1.x-dev
+drush -y en facetapi
+```
+and configure at ```admin/config/search/apachesolr/settings/solr/facets```.
+
 Some further information (YMMV) at http://drupalcode.org/project/apachesolr.git/blob_plain/refs/heads/7.x-1.x:/README.txt  
 
 If you want to search user pages, you should install 
