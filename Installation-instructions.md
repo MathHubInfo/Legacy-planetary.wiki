@@ -1,4 +1,5 @@
-## INSTALL PLANETARY ✓
+
+## INSTALL PLANETARY <a id="top">&nbsp;</a>✓
 
 ```
 git clone git://github.com/cdavid/drupal_planetary.git
