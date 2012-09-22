@@ -261,7 +261,9 @@ and visit ```admin/config/search/apachesolr``` to tick the box selecting User as
 
 There are some additional plugins but details on those will follow later.  See this ticket [#141](https://github.com/cdavid/drupal_planetary/issues/141) for some further notes.
 
-## WORK ON LATEX INTEGRATION TO GENERATE PDFs ✘
+## LATEX INTEGRATION TO GENERATE PDFs ✓
+
+This is handled by the ```planetmath_view_pdf``` module: make sure the PDFLaTeX command is correct for your system (```/usr/bin/pdflatex```) and create the output directory at ```sites/default/files/texpdf/```.
 
 ## INSTALL NNEXUS ✘
 
