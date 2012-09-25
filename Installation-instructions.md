@@ -57,7 +57,7 @@ drush -y dl og-7.x-2.x-dev entityreference-7.x-1.x-dev entity-7.x-1.x-dev \
  watcher-7.x-1.x-dev rdfx-7.x-2.x-dev
 ```
 
-Look through the [main installation instructions](http://trac.mathweb.org/planetary/wiki/DrupalPorting) to make sure you have all the necessary configuration steps sorted out.
+Look through the [main installation instructions](http://trac.mathweb.org/planetary/wiki/DrupalPorting) to make sure you have all the necessary configuration steps sorted out.  
 
 ## INSTALL LATEXML ✓
 
@@ -141,6 +141,8 @@ sudo make install
 ```
 
 ## SET UP PYRDFA ✓
+
+First of all, if you're going to use our ```pyrdfa``` module, don't forget that you'll have to patch the Drupal core (see full instructions for details)!
 
 ```
 git clone git://github.com/RDFLib/PyRDFa.git
