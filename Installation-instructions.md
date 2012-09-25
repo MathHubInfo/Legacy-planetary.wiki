@@ -145,12 +145,24 @@ sudo make install
 ```
 git clone git://github.com/RDFLib/PyRDFa.git
 cd PyRDFa
-python setup.py install
+sudo python setup.py install
 ```
 
-The relevant executable is in ```./scripts/localRDFa.py```
+The relevant executable is in ```./scripts/localRDFa.py```.  You can test it by pulling down some RDFa enhanced webpage and running
 
-(Note: ideally this would be set up to run as a web service, similar
+```
+python /path/to/PyRDFa/scripts/localRDFa.py -x in.html > out.xml
+```
+
+If you run into trouble it may be because you don't have the right versions of required libraries installed.  I solved these problems with the following commands (obtaining rdflib version 3.4.0-dev and html5lib version 0.95) and then rebuilt/reinstalled PyRDFa as above.
+
+```
+sudo pip install markdown
+git clone git://github.com/RDFLib/rdflib.git
+cd rdflib && sudo python setup.py install
+```
+
+(Further note: ideally this would be set up to run as a web service, similar
 to LaTeXML and so on, but that will take a moment to set up.)
 
 ## GET THE ACE EDITOR, AND PUT IT IN YOUR LIBRARIES DIRECTORY ✓
