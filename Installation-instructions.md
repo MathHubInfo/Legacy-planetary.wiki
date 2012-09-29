@@ -281,4 +281,7 @@ This is handled by the ```planetmath_view_pdf``` module: make sure the PDFLaTeX 
 
 ## INSTALL NNEXUS ✘
 
-installation instructions are similar to those for LaTeXML, will follow those later.
+```
+git clone git@github.com:dginev/nnexus.git
+```
+... installation instructions are similar to those for LaTeXML, will follow those later.
