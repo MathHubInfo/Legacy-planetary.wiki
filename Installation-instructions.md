@@ -78,7 +78,7 @@ make
 make install
 ```
 
-## CONFIGURE LATEXML TO RUN UNDER APACHE ✓
+### CONFIGURE LATEXML TO RUN UNDER APACHE ✓
 
 ```
 sudo apt-get install libapache2-mod-perl2 libplack-perl
@@ -279,7 +279,7 @@ There are some additional plugins but details on those will follow later.  See t
 
 This is handled by the ```planetmath_view_pdf``` module: make sure the PDFLaTeX command is correct for your system (```/usr/bin/pdflatex```) and create the output directory at ```sites/default/files/texpdf/```.
 
-## INSTALL NNEXUS ✘
+## INSTALL NNEXUS ✓
 
 ```
 git clone git@github.com:dginev/nnexus.git
@@ -316,3 +316,31 @@ Then, in order to run the server:
 ```
 morbo --listen=http://*:3001 nnexusmojo.pl
 ```
+
+### CONFIGURE NNEXUS TO RUN UNDER APACHE ✓
+
+Create a "nnexus" file in ```/etc/apache2/sites-available``` like this:
+
+```
+<VirtualHost *:80>
+    ServerName nnexus.example.com 
+    DocumentRoot /path/to/nnexus
+    Header set Access-Control-Allow-Origin * 
+    <Perl>
+      $ENV{PLACK_ENV} = 'production';
+      $ENV{MOJO_HOME} = '/path/to/nnexus';
+    </Perl>
+
+    <Location />
+      SetHandler perl-script
+      PerlHandler Plack::Handler::Apache2
+      PerlSetVar psgi_app /path/to/nnexus/nnexusmojo.pl
+    </Location>
+
+    ErrorLog /var/log/apache2/nnexus.error.log
+    LogLevel warn
+    CustomLog /var/log/apache2/nnexus.access.log combined
+</VirtualHost>
+```
+
+and turn it on.
