@@ -283,5 +283,14 @@ This is handled by the ```planetmath_view_pdf``` module: make sure the PDFLaTeX 
 
 ```
 git clone git@github.com:dginev/nnexus.git
+wget http://li101-104.members.linode.com/nnexus.sql.gz
+gunzip nnexus.sql.gz
+
+mysql> grant all on nnexusdb.* to 'nnexususer'@localhost identified by 'PASSWORD';
+mysql> create database nnexusdb;
+
+mysql -u nnexususer --password=PASSWORD nnexusdb < nnexus.sql
 ```
-... installation instructions are similar to those for LaTeXML, will follow those later.
+Now edit ```baseconf.xml``` so that ```dbname```, ```dbuser```, and ```dbpass``` match the values you specified above.
+
+... The rest of the installation instructions are similar to those for LaTeXML, will follow those later.
