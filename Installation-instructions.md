@@ -290,7 +290,16 @@ mysql> grant all on nnexusdb.* to 'nnexususer'@localhost identified by 'PASSWORD
 mysql> create database nnexusdb;
 
 mysql -u nnexususer --password=PASSWORD nnexusdb < nnexus.sql
+
+sudo perl -MCPAN -e shell
+cpan> install XML::Simple Data::Dumper LWP::Simple XML::Writer XML::SAX Unicode::String Graph
+cpan> exit
+
 ```
 Now edit ```baseconf.xml``` so that ```dbname```, ```dbuser```, and ```dbpass``` match the values you specified above.
 
-... The rest of the installation instructions are similar to those for LaTeXML, will follow those later.
+You can then run the NNexus server (e.g. from within GNU Screen) via
+
+```
+./nnexusserver.pl
+```
