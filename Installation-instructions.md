@@ -277,7 +277,7 @@ There are some additional plugins but details on those will follow later.  See t
 
 ## LATEX INTEGRATION TO GENERATE PDFs ✓
 
-This is handled by the ```planetmath_view_pdf``` module: make sure the PDFLaTeX command is correct for your system (```/usr/bin/pdflatex```) and create the output directory at ```sites/default/files/texpdf/```.
+This is handled by the ```planetmath_view_pdf``` module: make sure the PDFLaTeX command is correct for your system (e.g. ```/usr/bin/pdflatex``` perhaps?  Or ```/usr/local/texlive/2011/bin/x86_64-linux/pdflatex```?) and create the output directory at ```sites/default/files/texpdf/```.
 
 ## INSTALL NNEXUS ✓
 
