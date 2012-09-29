@@ -303,3 +303,16 @@ You can then run the NNexus server (e.g. from within GNU Screen) via
 ```
 ./nnexusserver.pl
 ```
+
+Alternatively, you can run it using Mojolicious and several other standard perl modules which can be installed via apt-get or cpan (cf. LaTeXML section above):
+
+```
+apt-get install libmojolicious-perl libxml-simple-perl \
+  libunicode-string-perl libgraph-perl libjson-perl
+```
+
+Then, in order to run the server:
+
+```
+morbo --listen=http://*:3001 nnexusmojo.pl
+```
