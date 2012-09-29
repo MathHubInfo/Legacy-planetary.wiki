@@ -87,7 +87,7 @@ sudo chgrp -R www-data /path/to/LaTeXML/webapp
 sudo chmod -R g+w /path/to/LaTeXML/webapp
 ```
 
-Create a "latexml" file in ``/etc/apache2/sites-available``` like this:
+Create a "latexml" file in ```/etc/apache2/sites-available``` like this:
 
 ```
 <VirtualHost *:80>
