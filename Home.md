@@ -12,3 +12,9 @@ If you're looking for a good place to get started with the code, you could try t
 
 * ["code cleanup" items](https://github.com/cdavid/drupal_planetary/issues?milestone=3&page=1&state=open) 
 * [issues tagged as "minor"](https://github.com/cdavid/drupal_planetary/issues?labels=minor&milestone=&page=1&state=open)
+
+Other nice stuff:
+
+* [Features to add](https://github.com/cdavid/drupal_planetary/issues?labels=feature&page=3&state=open)
+* [Bugs to fix](https://github.com/cdavid/drupal_planetary/issues?labels=bug&page=1&state=open)
+* [Possible projects](https://github.com/cdavid/drupal_planetary/issues?labels=project&page=1&state=open)
