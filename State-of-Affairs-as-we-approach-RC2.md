@@ -13,7 +13,7 @@ be extremely helpful:  Can we fully automate installation?  If so, we
 can do automated testing of point #4 in the future.
 5. Pick a "[minor](https://github.com/cdavid/drupal_planetary/issues?labels=minor&page=1&state=open)" issue to fix. If those are all fixed and you're still looking for something to do,
 either ask me and I'll create more, or you can pick up a harder task:
-6. Pick a "[feature](https://github.com/cdavid/drupal_planetary/issues?labels=feature&page=3&state=open)" and add it. Alternatively, find a "[bug](https://github.com/cdavid/drupal_planetary/issues?labels=bug&page=1&state=open)" and fix it. ("Features" and "Bugs" are likely to be more challenging than the "minor" issues -- and perhaps more fun!)
+6. Some interesting but challenging items are tagged as "[feature](https://github.com/cdavid/drupal_planetary/issues?labels=feature&page=3&state=open)".  Some other interesting and challenging items are tagged "[bug](https://github.com/cdavid/drupal_planetary/issues?labels=bug&page=1&state=open)". 
 7.  It gets harder still -- I've tagged a few issues as "[projects](https://github.com/cdavid/drupal_planetary/issues?labels=project&page=1&state=open)".
 These would require some creativity or at least some strong technical
 skills ;) 
