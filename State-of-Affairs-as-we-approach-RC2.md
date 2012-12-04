@@ -22,4 +22,5 @@ want to go into the Github site and do what I've been doing, you can
 add tags for those.
 
 I'll leave it at that for now.  But please do [get in touch with me](mailto:holtzermann17@gmail.com) if
-you're interested in helping out with this project!
+you're interested in helping out with this project!  You can also keep track of what I'm up to on [my calendar](
+https://www.google.com/calendar/embed?src=holtzermann17%40gmail.com&ctz=Europe/London). -Joe
