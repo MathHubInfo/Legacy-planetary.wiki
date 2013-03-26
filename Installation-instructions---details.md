@@ -101,7 +101,7 @@ rm -rf ./sites/all/modules/rdfx/vendor/arc/
 
 Do have a look at the Configuration section below even if you've used the installation profile, since there are some steps that it can't take care of (notably, configuring ReCAPTCHA).
 
-### Other (possible) dependencies =
+### Other (possible) dependencies
 
  * [LaTeXML](https://trac.mathweb.org/planetary/wiki/RunYourOwnDaemon)
  * [Virtuoso](https://trac.mathweb.org/planetary/wiki/PlanetaryMetadataHandling)
