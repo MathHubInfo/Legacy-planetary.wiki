@@ -1,7 +1,7 @@
 * [Installation instructions (condensed version)](https://github.com/cdavid/drupal_planetary/wiki/Installation-instructions)
-* [Installation instructions (detailed version)](https://github.com/cdavid/drupal_planetary/wiki/Installation-instructions-(detailed-version))
+* [Installation instructions (detailed version)](https://github.com/cdavid/drupal_planetary/wiki/Installation-instructions---details)
 
-If you want to get in touch with the Planetary dev team, we have a [Google Group](http://groups.google.com/group/planetary-dev) set up for that.
+If you want to get in touch with the Planetary dev team, use our [Google Group](http://groups.google.com/group/planetary-dev).
 
 Additional docs are on our [Trac](http://trac.mathweb.org/planetary).
 
