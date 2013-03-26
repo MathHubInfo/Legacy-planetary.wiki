@@ -6,8 +6,9 @@ If you want to get in touch with the Planetary dev team, use our [Google Group](
 Additional docs are on our [Trac](http://trac.mathweb.org/planetary).
 
 * [Progress Report 1](https://github.com/cdavid/drupal_planetary/wiki/State-of-Affairs-as-we-approach-RC2)
+* [Progress Report 2](https://github.com/cdavid/drupal_planetary/wiki/State-of-Affairs-now-that-we%27ve-published-RC3-as-PlanetMath-%22beta%22)
 
-## Just getting started?
+## Just getting started and looking for a way to help out?
 
 If you're looking for a good place to get started with the code, you could try these items, which should be relatively easy for beginners!
 
