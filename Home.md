@@ -5,6 +5,7 @@ Most of our user docs are on our [Trac](http://trac.mathweb.org/planetary), nota
 However you can also find a condensed version of the installation instructions on this wiki!
 
 * [Installation instructions (condensed version)](https://github.com/cdavid/drupal_planetary/wiki/Installation-instructions)
+* [Installation instructions (detailed version)]()
 
 If you want to get in touch with the Planetary dev team, we have a [Google Group](http://groups.google.com/group/planetary-dev) set up for that.
 
