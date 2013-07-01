@@ -85,7 +85,7 @@ drush site-install [profile-name] --account-name=[admin_UN] --account-pass=[admi
 * ```dd(array_keys($content));``` is a nice way to get a succinct overview of the contents of an array, e.g. when you're rendering individual elements of an array in some template.
 * `dpm(unserialize(...))` to make a readable version of serialized contents stored in MySQL
 
-If you want to use `dd` in combination with `drush`, see this [answer](http://drupal.stackexchange.com/questions/68189/enable-dd-for-drush-temporary-debug-drupal-txt-call-fails/68684#68684) on SXE.
+If you want to use `dd` in combination with `drush`, see this [answer](http://drupal.stackexchange.com/questions/68189/enable-dd-for-drush-temporary-debug-drupal-txt-call-fails/68684#68684) on SXE.  You can also use `drush_print` (within Drush scripts).
 
 ### Interactive Debugger!
 
