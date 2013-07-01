@@ -33,7 +33,7 @@ content or adding new features.
 
  * Use the [PlanetMath issue tracker](https://github.com/holtzermann17/planetmath-docs/issues) for PlanetMath organizational, strategic, and documentation issues;
  
- * Use the [KWARC Planetary Trac](http://trac.mathweb.org/planetary/wiki/DrupalPorting) instance for issues related to KWARC research prototypes;
+ * Use the [KWARC Planetary Trac](http://trac.mathweb.org/planetary/wiki/DrupalPorting) instance for issues related to KWARC research prototypes that use Planetary (account needed);
  
  * Use the [JOBAD issue tracker](https://github.com/KWARC/jobad/issues?state=open) for most issues related to Javascript;
  
@@ -132,7 +132,7 @@ A couple additional modules that make good examples:
 - The [correction](https://github.com/cdavid/drupal_planetary/tree/master/sites/all/modules/correction) module is by Alex Dumitru.
 - The [problem](https://github.com/cdavid/drupal_planetary/tree/master/sites/all/modules/problem) module is by me, modeled after Alex's code.  (A good example of how to adapt an existing module that does "almost" what you want.)
 
-> Some more detailed walkt throughs will appear below.
+> Some more detailed point-by-point walkthroughs will be gathered below.
 
 ### Menus
 
