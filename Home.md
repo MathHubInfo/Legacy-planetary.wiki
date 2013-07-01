@@ -3,7 +3,7 @@
 
 In addition:
 
-* [Documentation for Developers](https://github.com/KWARC/planetary/wiki/Planetary-Developer-Docs:-Drupal-by-Example) (work in progress
+* [Documentation for Developers](https://github.com/KWARC/planetary/wiki/Planetary-Developer-Docs:-Drupal-by-Example) (work in progress)
 
 If you want to get in touch with the Planetary dev team, use our [Google Group](http://groups.google.com/group/planetary-dev).
 
