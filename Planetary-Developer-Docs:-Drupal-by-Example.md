@@ -1,16 +1,10 @@
 # Intro
 
-These notes give an overview of what we’ve done so far in the
-Planetary project -- they will guide you through installation,
-debugging, writing your first module.  They will grow with time to
-include basic coverage of the tricky Drupal bits like hooks, themes,
-how to use jQuery, etc.
+These notes give an overview of what we’ve done so far in the Planetary project -- and more importantly, they will guide you through installation, debugging, writing your first module.  They will grow with time to include basic coverage of the tricky Drupal bits like hooks, themes, how to use jQuery, etc.
 
 ## Overview: Current Planetary Features (July, 2013)
 
-Questions, requests, profile, private message, tags/sections, scoring,
-notices, “ads”, orphanage, formatting, speed, backlinks.  Groups,
-editing UI.
+Questions, requests, profile, private message, tags/sections, scoring, notices, user “ads”, orphanage, formatting, speed, backlinks, groups, editing UI...
 
 ### Motivation to keep working!
 
