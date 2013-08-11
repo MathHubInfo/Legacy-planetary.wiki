@@ -57,7 +57,7 @@ In general, Drush is awesome - check out [this guide](https://drupal.org/files/d
 
 > Note that you can do more with drush than you might have thought -- for example, there's no drush command to rebuild permissions, but you can just do `drush php-eval 'node_access_rebuild();'`.
 
-Key ideas
+**Key points:** use `-v` for verbose output and `-v -d` for _even more_ verbose output.
 
 ### Git
 
