@@ -57,6 +57,8 @@ In general, Drush is awesome - check out [this guide](https://drupal.org/files/d
 
 > Note that you can do more with drush than you might have thought -- for example, there's no drush command to rebuild permissions, but you can just do `drush php-eval 'node_access_rebuild();'`.
 
+Key ideas
+
 ### Git
 
 > If you feel like you need to be a Github power user for a period of time, you can download and install [GHI](https://github.com/stephencelis/ghi), which provides a CLI for Github.
@@ -182,7 +184,7 @@ work better for dev work, i.e. faster.
 
 ### Backups
 
-`drush ard all,default –destination=../Backups/...` : scp that to disk from time to time (see: cron integration).
+`drush ard all,default --destination=../Backups/archive-name.tar` : scp that to disk from time to time (see: cron integration).
 
 ### Pushing source code
 
