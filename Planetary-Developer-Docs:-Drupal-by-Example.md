@@ -186,6 +186,10 @@ work better for dev work, i.e. faster.
 
 `drush ard all,default --destination=../Backups/archive-name.tar` : scp that to disk from time to time (see: cron integration).
 
+Restore via:
+
+`drush arr ../Backups/archive-name.tar`
+
 ### Pushing source code
 
 Load the latest code onto Github.
