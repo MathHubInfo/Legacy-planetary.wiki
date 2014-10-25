@@ -112,7 +112,7 @@ Do have a look at the Configuration section below even if you've used the instal
 
 ## Read this first!
 
-In order to use the fancy Unicode characters that are produced by recent versions of LaTeXML by default, you'll need to use "utf8mb4" encodings in your MySQL database.  Some details are documented [http://drupal.stackexchange.com/questions/50868/configuring-drupal-to-use-unicode-characters/50979 on StackExchange].  Apart from getting the MySQL settings right, you'll also have to patch your settings.php file AFTER installation and migration.
+In order to use the fancy Unicode characters that are produced by recent versions of LaTeXML by default, you'll need to use "utf8mb4" encodings in your MySQL database.  Some details are documented [on StackExchange](http://drupal.stackexchange.com/questions/50868/configuring-drupal-to-use-unicode-characters/50979).  Apart from getting the MySQL settings right, you'll also have to patch your settings.php file AFTER installation and migration.
 
 ```
 patch sites/default/settings.php settings.php.patch
