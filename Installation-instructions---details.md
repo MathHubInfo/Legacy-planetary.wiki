@@ -106,7 +106,7 @@ Do have a look at the Configuration section below even if you've used the instal
 ### Other (possible) dependencies
 
  * [LaTeXML](https://trac.mathweb.org/planetary/wiki/RunYourOwnDaemon)
- * [Virtuoso](https://trac.mathweb.org/planetary/wiki/PlanetaryMetadataHandling)
+ * [Virtuoso](https://trac.mathweb.org/planetary/wiki/PlanetaryMetadataHandling) [[Wayback](https://web.archive.org/web/20120501135745/https://trac.mathweb.org/planetary/wiki/PlanetaryMetadataHandling)]
  * [PyRDFa](https://trac.mathweb.org/planetary/wiki/PlanetaryMetadataHandling)
  * [ShareJS](https://trac.mathweb.org/planetary/wiki/PlanetaryRealTimeEditing)
 
