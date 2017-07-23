@@ -375,7 +375,7 @@ You can run
 
 ```
 mkdir ../Backups/
-drush ard all,default --destination../Backups/mysite.tar
+drush ard all,default --destination=../Backups/mysite.tar
 ```
 
 and restore the backups using
