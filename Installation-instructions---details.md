@@ -1,4 +1,4 @@
-Planetary is built on top of [Drupal](http://drupal.org).  You can get the code you need to install Planetary [on Github](https://github.com/cdavid/drupal_planetary). Installation is straightforward.  The platform is also pretty flexible: Planetary is already in use as the basis of a course discussion forum and an online mathematics encyclopedia.  We will be interested to hear how you get on with using the system: feel free to [get in touch](http://groups.google.com/group/planetary-dev ) if you have any comments or questions (or if you want to help improve the code)!
+Planetary is built on top of [Drupal](http://drupal.org).  You can get the code you need to install Planetary [on Github](https://github.com/KWARC/planetary). Installation is straightforward.  The platform is also pretty flexible: Planetary is already in use as the basis of a course discussion forum and an online mathematics encyclopedia.  We will be interested to hear how you get on with using the system: feel free to [get in touch](http://groups.google.com/group/planetary-dev ) if you have any comments or questions (or if you want to help improve the code)!
 
 # Detailed installation instructions
 
@@ -9,9 +9,9 @@ In addition, although you can mostly follow the instructions here in linear orde
 ## Getting Planetary
 
 ```
-git clone git://github.com/cdavid/drupal_planetary.git
-ln -s /home/planetary/drupal_planetary /var/www/drupal
-cd drupal_planetary
+git clone git://github.com/KWARC/planetary.git
+ln -s /home/planetary/planetary /var/www/drupal
+cd planetary
 chmod a+w sites/default/files
 cp sites/default/default.settings.php sites/default/settings.php
 chmod a+w sites/default/settings.php
