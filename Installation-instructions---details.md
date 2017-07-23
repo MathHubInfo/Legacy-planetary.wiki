@@ -32,9 +32,11 @@ You'll need to create a database for Drupal to use:
 ```
 $ mysql -u root -p
 mysql > CREATE DATABASE drupaldb;
-GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER
+mysql > GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER
 ON drupaldb.* TO 'drupaluser'@'localhost' IDENTIFIED BY 'make-up-a-password';
 ```
+
+Note: if you are [restoring from a backup](https://github.com/KWARC/planetary/wiki/Installation-instructions---details#backing-things-up-restoring-or-redeploying-elsewhere), the database, username, and password must match.  This information can be found in `sites/default/settings.php` on the upstream installation.
 
 ## Configure an Apache virtual host
 Stick something like this in a file in `/etc/apache2/sites-available` and enable it with `a2ensite`
